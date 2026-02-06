@@ -1,0 +1,15 @@
+A.txt
+B.txt
+C.txt
+Renamed: A.txt -> A.doc
+Renamed: B.txt -> B.doc
+Renamed: C.txt -> C.doc
+Directory created: Temp
+Copied: A.doc
+Copied: a.txt
+Copied: B.doc
+Copied: b.txt
+Copied: C.doc
+Copied: c.txt
+Copied: a.exe
+Copied: b.exe
