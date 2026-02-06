@@ -1,0 +1,12 @@
+A_ Copy.txt
+B.exe
+c.py
+C.txt
+A_ Copy.txt
+B.exe
+c.py
+
+A.txt
+B - Copy.txt
+B.txt
+Execution Time: 0.0017175674438476562 seconds
