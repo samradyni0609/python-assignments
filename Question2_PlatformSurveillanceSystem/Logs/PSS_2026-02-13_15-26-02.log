@@ -1,0 +1,2575 @@
+------------------------------------------------------------
+------ Platform Surveillance System ------
+Log Created At : Fri Feb 13 15:26:02 2026
+------------------------------------------------------------
+
+CPU Usage : 10.9 %
+RAM Usage : 75.6 %
+------------------------------------------------------------
+PID : 0
+Name : System Idle Process
+User : NT AUTHORITY\SYSTEM
+Status : running
+Start Time : 1970-01-01 05:30:00
+CPU % : 983.40
+Memory % : 0.00
+Open Files : 0
+------------------------------------------------------------
+PID : 4
+Name : System
+User : NT AUTHORITY\SYSTEM
+Status : running
+Start Time : 1970-01-01 05:30:00
+CPU % : 7.20
+Memory % : 0.09
+Open Files : 0
+------------------------------------------------------------
+PID : 188
+Name : 
+User : None
+Status : stopped
+Start Time : 2026-02-02 20:59:43
+CPU % : 0.00
+Memory % : 0.47
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 232
+Name : Registry
+User : None
+Status : running
+Start Time : 2026-02-02 20:59:43
+CPU % : 0.00
+Memory % : 0.47
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 468
+Name : LockApp.exe
+User : LAPTOP-MP1VA073\sam06
+Status : stopped
+Start Time : 2026-02-12 19:51:27
+CPU % : 0.00
+Memory % : 0.74
+Open Files : 10
+------------------------------------------------------------
+PID : 496
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:26
+CPU % : 0.00
+Memory % : 0.52
+Open Files : 34
+------------------------------------------------------------
+PID : 732
+Name : WUDFHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.10
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 768
+Name : smss.exe
+User : None
+Status : running
+Start Time : 2026-02-02 20:59:51
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 876
+Name : MsMpEng.exe
+User : None
+Status : running
+Start Time : 2026-02-10 16:00:51
+CPU % : 5.70
+Memory % : 1.69
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 880
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 4
+------------------------------------------------------------
+PID : 900
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.14
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1180
+Name : csrss.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:03
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1288
+Name : wininit.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1364
+Name : services.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1384
+Name : LsaIso.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1392
+Name : lsass.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 1.60
+Memory % : 0.19
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1464
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.00
+Memory % : 0.30
+Open Files : 12
+------------------------------------------------------------
+PID : 1528
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.30
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1548
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:37
+CPU % : 0.00
+Memory % : 0.11
+Open Files : 14
+------------------------------------------------------------
+PID : 1560
+Name : fontdrvhost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1608
+Name : WUDFHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1664
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 1.70
+Memory % : 0.17
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1684
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1708
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1712
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1740
+Name : XboxPcAppFT.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:13
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 8
+------------------------------------------------------------
+PID : 1760
+Name : WUDFHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:05
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1892
+Name : WUDFHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 1952
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:03:14
+CPU % : 0.00
+Memory % : 0.12
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2024
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2080
+Name : Locator.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:05:23
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2088
+Name : FileCoAuth.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:12:00
+CPU % : 0.00
+Memory % : 0.17
+Open Files : 1
+------------------------------------------------------------
+PID : 2108
+Name : RtkAudUService64.exe
+User : None
+Status : running
+Start Time : 2026-02-12 16:05:32
+CPU % : 0.00
+Memory % : 0.09
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2120
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2144
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2196
+Name : CrossDeviceResume.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:31
+CPU % : 0.00
+Memory % : 0.34
+Open Files : 7
+------------------------------------------------------------
+PID : 2248
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.09
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2264
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:19:09
+CPU % : 0.00
+Memory % : 0.07
+Open Files : 2
+------------------------------------------------------------
+PID : 2276
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.10
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2344
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.14
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2424
+Name : mc-wps-secdashboardservice.exe
+User : None
+Status : running
+Start Time : 2026-02-04 20:12:45
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2440
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2516
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.09
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2632
+Name : WUDFHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.07
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2648
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2800
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2936
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 2980
+Name : NVDisplay.Container.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 1.80
+Memory % : 0.27
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3012
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.16
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3044
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3052
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3060
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3084
+Name : MemCompression
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 1.34
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3112
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3176
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3184
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3268
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.10
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3276
+Name : RiotClientCrashHandler.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:07:58
+CPU % : 0.00
+Memory % : 0.05
+Open Files : 0
+------------------------------------------------------------
+PID : 3300
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3400
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:06
+CPU % : 7.40
+Memory % : 0.29
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3436
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.00
+Memory % : 0.05
+Open Files : 1
+------------------------------------------------------------
+PID : 3496
+Name : WmiPrvSE.exe
+User : None
+Status : running
+Start Time : 2026-02-13 15:07:13
+CPU % : 0.00
+Memory % : 0.14
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3648
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3668
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3676
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3688
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3704
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 1
+------------------------------------------------------------
+PID : 3856
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3880
+Name : RtkBtManServ.exe
+User : None
+Status : running
+Start Time : 2026-02-10 17:35:54
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3884
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.16
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3948
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 3988
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:46
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 16
+------------------------------------------------------------
+PID : 4144
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.12
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4180
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4192
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4300
+Name : spoolsv.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4400
+Name : AppProvisioningPlugin.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:01:17
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4500
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4568
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4604
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:30
+CPU % : 0.00
+Memory % : 0.37
+Open Files : 10
+------------------------------------------------------------
+PID : 4676
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.31
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4688
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.13
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4704
+Name : IntelCpHDCPSvc.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4712
+Name : AISControlService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4728
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4744
+Name : IntelAudioService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.07
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4752
+Name : ipf_uf.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4760
+Name : NahimicService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.18
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4768
+Name : jhi_service.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4776
+Name : LenovoUtilityService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.11
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4784
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.43
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4804
+Name : Lenovo.Modern.ImController.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.19
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4812
+Name : LenovoVantageService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.38
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4852
+Name : ipfsvc.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4864
+Name : RtkAudUService64.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4888
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4916
+Name : servicehost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 8.80
+Memory % : 0.27
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 4968
+Name : mc-fw-host.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.20
+Memory % : 0.91
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5068
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.19
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5080
+Name : UDClientService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.25
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5132
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5184
+Name : XtuService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.33
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5192
+Name : WMIRegistrationService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 5892
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:28
+CPU % : 0.00
+Memory % : 0.41
+Open Files : 16
+------------------------------------------------------------
+PID : 5980
+Name : logi_lamparray_service.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:07
+CPU % : 0.20
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 6032
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:07:30
+CPU % : 0.00
+Memory % : 0.17
+Open Files : 7
+------------------------------------------------------------
+PID : 6160
+Name : MpDefenderCoreService.exe
+User : None
+Status : running
+Start Time : 2026-02-10 16:00:51
+CPU % : 0.00
+Memory % : 0.13
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 6296
+Name : NgcIso.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:12
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 6472
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:08
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 6520
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:23
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 0
+------------------------------------------------------------
+PID : 6952
+Name : cmd.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.04
+Open Files : 0
+------------------------------------------------------------
+PID : 7076
+Name : WmiPrvSE.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:08
+CPU % : 0.00
+Memory % : 0.19
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 7132
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-06 22:10:18
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 7848
+Name : SearchIndexer.exe
+User : None
+Status : running
+Start Time : 2026-02-10 16:00:12
+CPU % : 3.30
+Memory % : 0.29
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 7944
+Name : unsecapp.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:08
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 7976
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:27
+CPU % : 0.20
+Memory % : 1.38
+Open Files : 69
+------------------------------------------------------------
+PID : 8072
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:09
+CPU % : 7.80
+Memory % : 0.26
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8252
+Name : ms-teams.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:21
+CPU % : 0.00
+Memory % : 0.28
+Open Files : 19
+------------------------------------------------------------
+PID : 8280
+Name : conhost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:01:17
+CPU % : 0.20
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8364
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:01:18
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8396
+Name : dwm.exe
+User : None
+Status : running
+Start Time : 2026-02-11 22:54:33
+CPU % : 0.00
+Memory % : 0.72
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8420
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.20
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8464
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:30
+CPU % : 0.00
+Memory % : 0.94
+Open Files : 8
+------------------------------------------------------------
+PID : 8484
+Name : IntelGraphicsSoftware.Service.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:09
+CPU % : 0.00
+Memory % : 0.09
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8588
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:45
+CPU % : 0.00
+Memory % : 0.07
+Open Files : 0
+------------------------------------------------------------
+PID : 8632
+Name : PresentMonService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8668
+Name : conhost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8688
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.22
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8840
+Name : AggregatorHost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 8936
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.14
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9000
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:10
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9028
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:50
+CPU % : 0.00
+Memory % : 0.01
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9212
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:36
+CPU % : 0.00
+Memory % : 0.86
+Open Files : 100
+------------------------------------------------------------
+PID : 9412
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:21
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 1
+------------------------------------------------------------
+PID : 9540
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:03:21
+CPU % : 0.00
+Memory % : 0.18
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9552
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:27
+CPU % : 0.00
+Memory % : 0.28
+Open Files : 2
+------------------------------------------------------------
+PID : 9580
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:11
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9652
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-05 18:19:48
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9720
+Name : XboxPcTray.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:13
+CPU % : 0.00
+Memory % : 0.32
+Open Files : 11
+------------------------------------------------------------
+PID : 9796
+Name : msedge.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:34:31
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 14
+------------------------------------------------------------
+PID : 9884
+Name : WmiApSrv.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:05:24
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9920
+Name : LenovoNow.Task.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:10:30
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 9948
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:32
+CPU % : 0.00
+Memory % : 1.05
+Open Files : 5
+------------------------------------------------------------
+PID : 9952
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:11
+CPU % : 0.00
+Memory % : 0.15
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 10376
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:11
+CPU % : 0.00
+Memory % : 0.14
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 10468
+Name : msedge.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:34:31
+CPU % : 0.00
+Memory % : 0.37
+Open Files : 4
+------------------------------------------------------------
+PID : 10488
+Name : NisSrv.exe
+User : None
+Status : running
+Start Time : 2026-02-10 16:01:19
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 10544
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:12
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 10936
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:12
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 10968
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:36
+CPU % : 0.00
+Memory % : 0.04
+Open Files : 1
+------------------------------------------------------------
+PID : 11148
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:12
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 11352
+Name : NVDisplay.Container.exe
+User : None
+Status : running
+Start Time : 2026-02-11 22:54:41
+CPU % : 0.00
+Memory % : 0.36
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 11596
+Name : MessagingPlugin.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.00
+Memory % : 0.22
+Open Files : 9
+------------------------------------------------------------
+PID : 11728
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-03 21:27:48
+CPU % : 0.00
+Memory % : 0.02
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 11776
+Name : NahimicSvc32.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.00
+Memory % : 0.03
+Open Files : 1
+------------------------------------------------------------
+PID : 11796
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:28
+CPU % : 0.00
+Memory % : 0.96
+Open Files : 4
+------------------------------------------------------------
+PID : 11832
+Name : FnHotkeyCapsLKNumLK.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:31
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 12048
+Name : UserOOBEBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:19:09
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 0
+------------------------------------------------------------
+PID : 12232
+Name : vgtray.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:07:08
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 0
+------------------------------------------------------------
+PID : 12392
+Name : WidgetService.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 9
+------------------------------------------------------------
+PID : 12496
+Name : cmd.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:20:38
+CPU % : 0.00
+Memory % : 0.05
+Open Files : 1
+------------------------------------------------------------
+PID : 12508
+Name : unsecapp.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 0
+------------------------------------------------------------
+PID : 12628
+Name : AppActions.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:12:31
+CPU % : 0.00
+Memory % : 0.29
+Open Files : 0
+------------------------------------------------------------
+PID : 12776
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-03 21:28:50
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 12792
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:32
+CPU % : 0.00
+Memory % : 0.79
+Open Files : 5
+------------------------------------------------------------
+PID : 12848
+Name : SystemSettings.exe
+User : LAPTOP-MP1VA073\sam06
+Status : stopped
+Start Time : 2026-02-12 16:19:06
+CPU % : 0.00
+Memory % : 0.01
+Open Files : 22
+------------------------------------------------------------
+PID : 12864
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:39
+CPU % : 0.00
+Memory % : 5.48
+Open Files : 18
+------------------------------------------------------------
+PID : 13760
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:46
+CPU % : 0.30
+Memory % : 0.24
+Open Files : 19
+------------------------------------------------------------
+PID : 13792
+Name : ShellHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:42:23
+CPU % : 0.00
+Memory % : 0.45
+Open Files : 5
+------------------------------------------------------------
+PID : 13836
+Name : SecurityHealthService.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:39
+CPU % : 0.00
+Memory % : 0.15
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 14296
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:32
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 1
+------------------------------------------------------------
+PID : 14372
+Name : TextInputHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:45
+CPU % : 0.00
+Memory % : 0.75
+Open Files : 9
+------------------------------------------------------------
+PID : 14492
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:51
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 14512
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-06 22:10:18
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 14724
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 19:51:28
+CPU % : 0.00
+Memory % : 0.39
+Open Files : 4
+------------------------------------------------------------
+PID : 14828
+Name : SearchHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.92
+Open Files : 22
+------------------------------------------------------------
+PID : 14904
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.20
+Memory % : 0.89
+Open Files : 91
+------------------------------------------------------------
+PID : 15016
+Name : msedge.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:34:31
+CPU % : 0.20
+Memory % : 0.99
+Open Files : 94
+------------------------------------------------------------
+PID : 15072
+Name : LenovoVantage-(LenovoGamingSystemAddin).exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:23
+CPU % : 0.30
+Memory % : 0.11
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 15136
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:22
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 25
+------------------------------------------------------------
+PID : 15300
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-13 12:55:12
+CPU % : 0.10
+Memory % : 0.29
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 15456
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:28
+CPU % : 0.00
+Memory % : 2.01
+Open Files : 54
+------------------------------------------------------------
+PID : 15536
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:37
+CPU % : 0.00
+Memory % : 0.87
+Open Files : 35
+------------------------------------------------------------
+PID : 15852
+Name : StartMenuExperienceHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 1.05
+Open Files : 20
+------------------------------------------------------------
+PID : 16068
+Name : RtkAudUService64.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:06:37
+CPU % : 0.00
+Memory % : 0.10
+Open Files : 1
+------------------------------------------------------------
+PID : 16168
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 4
+------------------------------------------------------------
+PID : 16200
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:00:32
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 16220
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:21
+CPU % : 0.30
+Memory % : 1.82
+Open Files : 180
+------------------------------------------------------------
+PID : 16504
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.10
+Memory % : 0.05
+Open Files : 19
+------------------------------------------------------------
+PID : 16688
+Name : nahimicNotifSys.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:06:03
+CPU % : 0.00
+Memory % : 0.25
+Open Files : 14
+------------------------------------------------------------
+PID : 16768
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-13 13:19:09
+CPU % : 0.10
+Memory % : 0.20
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 16784
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.00
+Memory % : 0.16
+Open Files : 21
+------------------------------------------------------------
+PID : 16944
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.00
+Memory % : 0.87
+Open Files : 4
+------------------------------------------------------------
+PID : 17008
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:22
+CPU % : 0.00
+Memory % : 0.43
+Open Files : 20
+------------------------------------------------------------
+PID : 17324
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-11 18:18:21
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17332
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:01:43
+CPU % : 0.00
+Memory % : 0.07
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17364
+Name : OfficeClickToRun.exe
+User : None
+Status : running
+Start Time : 2026-02-09 14:51:13
+CPU % : 0.00
+Memory % : 0.23
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17476
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:02:10
+CPU % : 0.40
+Memory % : 0.19
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17612
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:02:10
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17692
+Name : msedge.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:34:31
+CPU % : 0.10
+Memory % : 0.33
+Open Files : 18
+------------------------------------------------------------
+PID : 17780
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.00
+Memory % : 0.04
+Open Files : 1
+------------------------------------------------------------
+PID : 17860
+Name : ApplicationFrameHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:06:12
+CPU % : 0.00
+Memory % : 0.40
+Open Files : 8
+------------------------------------------------------------
+PID : 17876
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:02:11
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 17916
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.10
+Memory % : 0.05
+Open Files : 4
+------------------------------------------------------------
+PID : 17964
+Name : cmd.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.04
+Open Files : 0
+------------------------------------------------------------
+PID : 17972
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:02:11
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 18028
+Name : explorer.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.10
+Memory % : 3.06
+Open Files : 73
+------------------------------------------------------------
+PID : 18044
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:02:11
+CPU % : 0.10
+Memory % : 0.17
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 18064
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:29
+CPU % : 0.00
+Memory % : 1.78
+Open Files : 23
+------------------------------------------------------------
+PID : 18116
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.00
+Memory % : 0.35
+Open Files : 8
+------------------------------------------------------------
+PID : 18160
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-02 21:03:42
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 18296
+Name : NahimicSvc64.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.10
+Memory % : 0.08
+Open Files : 8
+------------------------------------------------------------
+PID : 18392
+Name : mc-extn-browserhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.14
+Open Files : 2
+------------------------------------------------------------
+PID : 18456
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:06:13
+CPU % : 0.00
+Memory % : 0.13
+Open Files : 1
+------------------------------------------------------------
+PID : 18540
+Name : jucheck.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:33:25
+CPU % : 0.00
+Memory % : 0.17
+Open Files : 4
+------------------------------------------------------------
+PID : 18728
+Name : Legion Arena.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:10
+CPU % : 11.90
+Memory % : 0.80
+Open Files : 50
+------------------------------------------------------------
+PID : 18764
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-03 14:58:06
+CPU % : 0.60
+Memory % : 0.17
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 18928
+Name : SEGameTool.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:10:46
+CPU % : 0.00
+Memory % : 0.11
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 19328
+Name : SearchProtocolHost.exe
+User : None
+Status : running
+Start Time : 2026-02-13 15:24:19
+CPU % : 0.00
+Memory % : 0.15
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 19448
+Name : mc-fw-host.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:32
+CPU % : 0.00
+Memory % : 0.17
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 19668
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-03 15:00:31
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 19852
+Name : jusched.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:10:14
+CPU % : 0.00
+Memory % : 0.18
+Open Files : 6
+------------------------------------------------------------
+PID : 19912
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:37:08
+CPU % : 0.00
+Memory % : 2.47
+Open Files : 62
+------------------------------------------------------------
+PID : 20276
+Name : taskhostw.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.00
+Memory % : 0.17
+Open Files : 8
+------------------------------------------------------------
+PID : 20340
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:46
+CPU % : 2.90
+Memory % : 0.76
+Open Files : 138
+------------------------------------------------------------
+PID : 20348
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:38
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 2
+------------------------------------------------------------
+PID : 20660
+Name : ctfmon.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:32
+CPU % : 0.00
+Memory % : 0.20
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 20672
+Name : FnHotkeyUtility.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:33
+CPU % : 0.00
+Memory % : 0.19
+Open Files : 7
+------------------------------------------------------------
+PID : 20692
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.10
+Memory % : 0.15
+Open Files : 99
+------------------------------------------------------------
+PID : 21004
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-10 16:08:58
+CPU % : 0.00
+Memory % : 0.03
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 21192
+Name : LenovoVantage-(GenericMessagingAddin).exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:10:30
+CPU % : 0.10
+Memory % : 0.07
+Open Files : 55
+------------------------------------------------------------
+PID : 21368
+Name : WindowsTerminal.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:20:39
+CPU % : 0.10
+Memory % : 0.79
+Open Files : 10
+------------------------------------------------------------
+PID : 21408
+Name : MoNotificationUx.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:11:57
+CPU % : 0.00
+Memory % : 0.12
+Open Files : 1
+------------------------------------------------------------
+PID : 21580
+Name : sihost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.00
+Memory % : 0.31
+Open Files : 4
+------------------------------------------------------------
+PID : 22156
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:46
+CPU % : 0.00
+Memory % : 0.06
+Open Files : 1
+------------------------------------------------------------
+PID : 22208
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:28
+CPU % : 0.00
+Memory % : 1.96
+Open Files : 60
+------------------------------------------------------------
+PID : 22280
+Name : Widgets.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.38
+Open Files : 16
+------------------------------------------------------------
+PID : 22304
+Name : fontdrvhost.exe
+User : None
+Status : running
+Start Time : 2026-02-11 22:54:33
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 22328
+Name : NahimicAPO4Volume.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.00
+Memory % : 0.04
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 22388
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:33
+CPU % : 0.00
+Memory % : 0.08
+Open Files : 1
+------------------------------------------------------------
+PID : 22616
+Name : LenovoVantage-(VantageCoreAddin).exe
+User : None
+Status : running
+Start Time : 2026-02-11 18:24:44
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 22620
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:34
+CPU % : 0.00
+Memory % : 0.03
+Open Files : 1
+------------------------------------------------------------
+PID : 22776
+Name : OpenConsole.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:20:39
+CPU % : 3.70
+Memory % : 0.17
+Open Files : 2
+------------------------------------------------------------
+PID : 22780
+Name : RiotClientServices.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:07:55
+CPU % : 0.20
+Memory % : 0.77
+Open Files : 6
+------------------------------------------------------------
+PID : 22848
+Name : msedge.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 12:34:31
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 1
+------------------------------------------------------------
+PID : 22864
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:30
+CPU % : 0.00
+Memory % : 1.05
+Open Files : 9
+------------------------------------------------------------
+PID : 23056
+Name : browserhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:25
+CPU % : 0.00
+Memory % : 0.13
+Open Files : 0
+------------------------------------------------------------
+PID : 23236
+Name : python.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:23:17
+CPU % : 66.90
+Memory % : 0.19
+Open Files : 2
+------------------------------------------------------------
+PID : 23280
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:26:03
+CPU % : 0.00
+Memory % : 0.53
+Open Files : 8
+------------------------------------------------------------
+PID : 23440
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:24
+CPU % : 0.00
+Memory % : 0.60
+Open Files : 9
+------------------------------------------------------------
+PID : 23524
+Name : mc-vpn.exe
+User : None
+Status : running
+Start Time : 2026-02-03 15:00:03
+CPU % : 0.00
+Memory % : 0.21
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 23640
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:08:24
+CPU % : 0.00
+Memory % : 0.02
+Open Files : 18
+------------------------------------------------------------
+PID : 23908
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.43
+Open Files : 10
+------------------------------------------------------------
+PID : 23928
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:46
+CPU % : 0.10
+Memory % : 0.10
+Open Files : 3
+------------------------------------------------------------
+PID : 24228
+Name : OneDrive.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:07:25
+CPU % : 0.00
+Memory % : 0.82
+Open Files : 46
+------------------------------------------------------------
+PID : 24316
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 19:51:35
+CPU % : 0.00
+Memory % : 0.18
+Open Files : 6
+------------------------------------------------------------
+PID : 24360
+Name : csrss.exe
+User : None
+Status : running
+Start Time : 2026-02-11 22:54:33
+CPU % : 1.40
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 24556
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-13 14:57:09
+CPU % : 0.00
+Memory % : 0.06
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 24820
+Name : uihost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:32
+CPU % : 0.00
+Memory % : 0.21
+Open Files : 2
+------------------------------------------------------------
+PID : 24896
+Name : ShellExperienceHost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : stopped
+Start Time : 2026-02-13 11:37:07
+CPU % : 0.00
+Memory % : 0.63
+Open Files : 8
+------------------------------------------------------------
+PID : 24900
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:35:30
+CPU % : 0.00
+Memory % : 0.15
+Open Files : 7
+------------------------------------------------------------
+PID : 24944
+Name : SecurityHealthSystray.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:06:07
+CPU % : 0.00
+Memory % : 0.08
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 25320
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:37
+CPU % : 0.00
+Memory % : 0.52
+Open Files : 4
+------------------------------------------------------------
+PID : 25364
+Name : unsecapp.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:31
+CPU % : 0.00
+Memory % : 0.05
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 25572
+Name : OneDrive.Sync.Service.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:43:37
+CPU % : 0.00
+Memory % : 0.04
+Open Files : 20
+------------------------------------------------------------
+PID : 25692
+Name : Nahimic3.exe
+User : LAPTOP-MP1VA073\sam06
+Status : stopped
+Start Time : 2026-02-12 16:06:12
+CPU % : 0.00
+Memory % : 0.39
+Open Files : 9
+------------------------------------------------------------
+PID : 25716
+Name : dllhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:42:51
+CPU % : 0.00
+Memory % : 0.10
+Open Files : 0
+------------------------------------------------------------
+PID : 25840
+Name : powershell.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:33
+CPU % : 0.00
+Memory % : 0.78
+Open Files : 8
+------------------------------------------------------------
+PID : 25844
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:37
+CPU % : 0.00
+Memory % : 0.28
+Open Files : 19
+------------------------------------------------------------
+PID : 25968
+Name : conhost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:20:39
+CPU % : 0.00
+Memory % : 0.09
+Open Files : 1
+------------------------------------------------------------
+PID : 26124
+Name : Code.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:29
+CPU % : 0.00
+Memory % : 0.98
+Open Files : 7
+------------------------------------------------------------
+PID : 26820
+Name : RuntimeBroker.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 11:37:07
+CPU % : 0.00
+Memory % : 0.19
+Open Files : 2
+------------------------------------------------------------
+PID : 26912
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:35
+CPU % : 0.00
+Memory % : 0.47
+Open Files : 11
+------------------------------------------------------------
+PID : 26916
+Name : ipf_helper.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:32
+CPU % : 0.10
+Memory % : 0.07
+Open Files : 0
+------------------------------------------------------------
+PID : 26980
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.00
+Memory % : 0.53
+Open Files : 34
+------------------------------------------------------------
+PID : 27148
+Name : WhatsApp.Root.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:43
+CPU % : 0.40
+Memory % : 1.84
+Open Files : 130
+------------------------------------------------------------
+PID : 27152
+Name : winlogon.exe
+User : None
+Status : running
+Start Time : 2026-02-11 22:54:33
+CPU % : 0.00
+Memory % : 0.13
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 27156
+Name : svchost.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:05:30
+CPU % : 0.00
+Memory % : 0.28
+Open Files : 8
+------------------------------------------------------------
+PID : 27300
+Name : svchost.exe
+User : None
+Status : running
+Start Time : 2026-02-13 12:16:38
+CPU % : 0.00
+Memory % : 0.09
+Open Files : Access Denied
+------------------------------------------------------------
+PID : 27304
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:14:06
+CPU % : 0.00
+Memory % : 1.88
+Open Files : 3
+------------------------------------------------------------
+PID : 27340
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-12 16:09:50
+CPU % : 0.30
+Memory % : 2.88
+Open Files : 48
+------------------------------------------------------------
+PID : 28232
+Name : chrome.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:24:35
+CPU % : 0.00
+Memory % : 0.24
+Open Files : 9
+------------------------------------------------------------
+PID : 28296
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.00
+Memory % : 0.16
+Open Files : 12
+------------------------------------------------------------
+PID : 28396
+Name : msedgewebview2.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 13:28:12
+CPU % : 0.00
+Memory % : 0.32
+Open Files : 17
+------------------------------------------------------------
+PID : 29420
+Name : pet.exe
+User : LAPTOP-MP1VA073\sam06
+Status : running
+Start Time : 2026-02-13 15:17:32
+CPU % : 0.00
+Memory % : 0.07
+Open Files : 2
+------------------------------------------------------------
+------------ End of Log File -------------
+------------------------------------------------------------

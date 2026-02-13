@@ -1,0 +1,89 @@
+------------------------------------------------------------
+------ Platform Surveillance System ------
+Log Created At : Fri Feb 13 16:04:48 2026
+------------------------------------------------------------
+
+Top 10 Memory Consuming Processes
+------------------------------------------------------------
+Process Name : Code.exe
+PID : 6940
+Threads : 19
+Open Files : 18
+RSS (MB) : 737.8
+VMS (MB) : 755.98
+Memory % : 6.15
+------------------------------------------------------------
+Process Name : MemCompression
+PID : 3084
+Threads : 54
+Open Files : Access Denied
+RSS (MB) : 367.16
+VMS (MB) : 2.44
+Memory % : 3.06
+------------------------------------------------------------
+Process Name : explorer.exe
+PID : 18028
+Threads : 178
+Open Files : 73
+RSS (MB) : 342.58
+VMS (MB) : 384.59
+Memory % : 2.86
+------------------------------------------------------------
+Process Name : msedgewebview2.exe
+PID : 27340
+Threads : 30
+Open Files : 48
+RSS (MB) : 324.6
+VMS (MB) : 371.53
+Memory % : 2.71
+------------------------------------------------------------
+Process Name : chrome.exe
+PID : 19912
+Threads : 27
+Open Files : 66
+RSS (MB) : 324.2
+VMS (MB) : 296.98
+Memory % : 2.7
+------------------------------------------------------------
+Process Name : Code.exe
+PID : 15456
+Threads : 24
+Open Files : 54
+RSS (MB) : 310.74
+VMS (MB) : 286.98
+Memory % : 2.59
+------------------------------------------------------------
+Process Name : chrome.exe
+PID : 22208
+Threads : 27
+Open Files : 60
+RSS (MB) : 242.54
+VMS (MB) : 230.78
+Memory % : 2.02
+------------------------------------------------------------
+Process Name : Code.exe
+PID : 6844
+Threads : 23
+Open Files : 23
+RSS (MB) : 229.4
+VMS (MB) : 187.27
+Memory % : 1.91
+------------------------------------------------------------
+Process Name : WhatsApp.Root.exe
+PID : 27148
+Threads : 51
+Open Files : 130
+RSS (MB) : 220.36
+VMS (MB) : 128.14
+Memory % : 1.84
+------------------------------------------------------------
+Process Name : chrome.exe
+PID : 16220
+Threads : 46
+Open Files : 186
+RSS (MB) : 212.18
+VMS (MB) : 125.63
+Memory % : 1.77
+------------------------------------------------------------
+------------ End of Log File -------------
+------------------------------------------------------------
