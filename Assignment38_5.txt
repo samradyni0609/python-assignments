@@ -1,0 +1,5 @@
+Students who study for more hours generally have a higher chance of passing
+Attendance also shows a strong positive relationship with the final result
+Students with low study hours and poor attendance mostly failed
+Most students with attendance above 75% and study hours above 5 passed
+Therefore, both study hours and attendance significantly affect performance
