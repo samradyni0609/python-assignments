@@ -1,0 +1,15 @@
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.metrics import accuracy_score
+
+df = pd.read_csv("student_performance_ml.csv")
+X = df.drop("FinalResult", axis=1)
+y = df["FinalResult"]
+
+for r in [0,10,42]:
+    X_train, X_test, y_train, y_test = train_test_split(X,y,test_size=0.2,random_state=r)
+    model = DecisionTreeClassifier(random_state=r)
+    model.fit(X_train,y_train)
+    acc = accuracy_score(y_test, model.predict(X_test))
+    print("Random state",r,"Accuracy:",acc)
